@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+python-dotenv
+requests
+transformers
+torch
+pillow
